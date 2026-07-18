@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <title>Research Atlas</title>
+    <link rel="stylesheet" href="css/arf.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <div class="hero-line">
+          <p class="eyebrow">Research atlas</p>
+          <span class="hero-tag">Open-source intelligence</span>
+        </div>
+        <h1>Browse public sources with the calm of a field guide.</h1>
+        <p class="hero-copy">
+          This atlas turns OSINT categories into a clear map of inquiry, helping you search, select, and inspect each lane with focus.
+        </p>
+      </header>
+
+      <section class="toolbar" aria-label="Search tools">
+        <label class="search-field" for="search-input">
+          <span class="search-label">Search</span>
+          <input id="search-input" type="text" placeholder="Search the atlas..." autocomplete="off" />
+        </label>
+        <button id="clear-search" class="ghost-btn" type="button">Clear</button>
+      </section>
+
+      <section class="results-meta" aria-live="polite">
+        <p id="results-count">Showing all 33 categories in the atlas</p>
+      </section>
+
+      <section id="category-grid" class="category-grid" aria-label="Tool categories"></section>
+
+      <section id="category-detail" class="detail-panel" aria-live="polite">
+        <div class="detail-header">
+          <p class="eyebrow">Active focus</p>
+          <h2 id="detail-title">Choose a category</h2>
+        </div>
+        <p id="detail-description">Select a card to reveal the tools tied to that path of investigation.</p>
+        <div id="detail-list" class="detail-list"></div>
+      </section>
+    </main>
+
+    <script src="js/arf.js"></script>
+  </body>
+</html>
